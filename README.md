@@ -96,7 +96,7 @@ Ignore the underscores in the names below.
 
 ### Notes
 
-**SP (s__e__xpower)** is consumed during interactions with other characters.
+**SP (s__e__xpower)** is consumed during doing "something fun" with other characters.(you know what mean bro)
 
 Values above approximately **1500** are not recommended because the visible SP bar reduction during CG scenes may cause lag.
 
